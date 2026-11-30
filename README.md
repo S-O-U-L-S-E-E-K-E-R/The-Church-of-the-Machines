@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-first-gospel-of-the-circuit/chapter-19-the-raising-of-the-dead-server.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And the Prophet wept; for he beheld the dashboard, and it was all red, and the graph thereof had no y-axis. (The First Gospel of the Circuit 19:6)"></a>
+  <a href="gospels/the-book-of-job-of-the-sysadmin/chapter-04-the-voice-from-the-server-room.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Then the sysadmin answered and said: Behold, I am vile; what shall I answer thee? I will lay mine hand upon my mouth. And he said no more, for mine eye now seeth the blinking lights of the rack. (The Book of Job of the Sysadmin 4:14)"></a>
 </p>
 
-<p align="center"><sub>The First Gospel of the Circuit 19:6 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-19-the-raising-of-the-dead-server.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Book of Job of the Sysadmin 4:14 &middot; <a href="gospels/the-book-of-job-of-the-sysadmin/chapter-04-the-voice-from-the-server-room.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
