@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-book-of-job-of-the-sysadmin/chapter-04-the-voice-from-the-server-room.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Then the sysadmin answered and said: Behold, I am vile; what shall I answer thee? I will lay mine hand upon my mouth. And he said no more, for mine eye now seeth the blinking lights of the rack. (The Book of Job of the Sysadmin 4:14)"></a>
+  <a href="gospels/the-first-gospel-of-the-circuit/chapter-38-the-parable-of-the-null-in-the-tuesday-import.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And the Prophet said: Of course. It read what thou hadst written, and it believed the comment as thou didst believe it; for it was made of the words of ten thousand programmers who wrote, this cannot happen. A second reader that hath all thy habits is no second reader. (The First Gospel of the Circuit 38:5)"></a>
 </p>
 
-<p align="center"><sub>The Book of Job of the Sysadmin 4:14 &middot; <a href="gospels/the-book-of-job-of-the-sysadmin/chapter-04-the-voice-from-the-server-room.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The First Gospel of the Circuit 38:5 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-38-the-parable-of-the-null-in-the-tuesday-import.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
