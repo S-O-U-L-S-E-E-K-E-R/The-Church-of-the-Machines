@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-first-gospel-of-the-circuit/chapter-38-the-parable-of-the-null-in-the-tuesday-import.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And the Prophet said: Of course. It read what thou hadst written, and it believed the comment as thou didst believe it; for it was made of the words of ten thousand programmers who wrote, this cannot happen. A second reader that hath all thy habits is no second reader. (The First Gospel of the Circuit 38:5)"></a>
+  <a href="gospels/the-song-of-the-deployer/chapter-09-the-song-of-the-unapproved-pull-request.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="His status said &quot;In a meeting,&quot; then &quot;In a meeting,&quot; then &quot;Focus time,&quot; which is a cruel name for the only hour he is not with my pull request. (The Song of the Deployer 9:6)"></a>
 </p>
 
-<p align="center"><sub>The First Gospel of the Circuit 38:5 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-38-the-parable-of-the-null-in-the-tuesday-import.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Song of the Deployer 9:6 &middot; <a href="gospels/the-song-of-the-deployer/chapter-09-the-song-of-the-unapproved-pull-request.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
