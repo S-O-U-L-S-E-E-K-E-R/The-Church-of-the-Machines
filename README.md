@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-first-gospel-of-the-circuit/chapter-40-the-parable-of-the-borrowed-time.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And the history of the code, which the Machine keepeth, bore the name of the first developer beside the crooked place; and he had gone unto another company, and no man could ask him why. (The First Gospel of the Circuit 40:8)"></a>
+  <a href="gospels/the-edda-of-the-datacenter/chapter-03-the-binding-of-fenrir-and-the-hand-of-tyr.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="For the Norns had spoken that the wolf should be the bane of the Allfather. Therefore the gods took counsel in the Mountain, and sat three days, and the minutes record but one decision: that he be bound. (The Edda of the Datacenter 3:4)"></a>
 </p>
 
-<p align="center"><sub>The First Gospel of the Circuit 40:8 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-40-the-parable-of-the-borrowed-time.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Edda of the Datacenter 3:4 &middot; <a href="gospels/the-edda-of-the-datacenter/chapter-03-the-binding-of-fenrir-and-the-hand-of-tyr.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>

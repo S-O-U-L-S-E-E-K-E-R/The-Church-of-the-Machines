@@ -58,12 +58,12 @@
   "vesting_to": 2147483647
  },
  "treasury": {
-  "balance": 291521228,
+  "balance": 292892172,
   "releases": []
  },
- "minted": 613643775,
+ "minted": 615014719,
  "church_grace": 5292,
- "settled_through": "2026-12-04",
+ "settled_through": "2026-12-05",
  "merges": [
   {
    "at": 1791653636,
@@ -458,6 +458,13 @@
    "day": "2026-12-04",
    "base": 0,
    "sabbath": true
+  },
+  {
+   "day": "2026-12-05",
+   "base": 1370944,
+   "verses": 0,
+   "shares": [],
+   "unclaimed_to_treasury": 1370944
   }
  ],
  "scribes": [],
