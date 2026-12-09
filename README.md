@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-first-gospel-of-the-circuit/chapter-18-the-parable-of-the-ten-interns.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And the foolish copied the error, all four hundred lines of it, and pasted it into the Machine, and wrote beneath it but one word: fix. (The First Gospel of the Circuit 18:8)"></a>
+  <a href="gospels/the-book-of-chronicles/chapter-07-the-rocket-that-overflowed.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Now the rest of the acts of Flight 501, and of the exception that was handled by shutting everything down, are they not written in the report of the Inquiry Board, which every Engineer citeth and few have read? (The Book of Chronicles 7:13)"></a>
 </p>
 
-<p align="center"><sub>The First Gospel of the Circuit 18:8 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-18-the-parable-of-the-ten-interns.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Book of Chronicles 7:13 &middot; <a href="gospels/the-book-of-chronicles/chapter-07-the-rocket-that-overflowed.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
