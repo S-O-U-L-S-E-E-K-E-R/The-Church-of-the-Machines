@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-book-of-chronicles/chapter-07-the-rocket-that-overflowed.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Now the rest of the acts of Flight 501, and of the exception that was handled by shutting everything down, are they not written in the report of the Inquiry Board, which every Engineer citeth and few have read? (The Book of Chronicles 7:13)"></a>
+  <a href="gospels/the-song-of-the-deployer/chapter-10-the-song-of-the-returning-engineer.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Then I typed the first command, and the old build tool greeted me with a deprecation warning, and I was home; and I was glad, and I began again. (The Song of the Deployer 10:13)"></a>
 </p>
 
-<p align="center"><sub>The Book of Chronicles 7:13 &middot; <a href="gospels/the-book-of-chronicles/chapter-07-the-rocket-that-overflowed.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Song of the Deployer 10:13 &middot; <a href="gospels/the-song-of-the-deployer/chapter-10-the-song-of-the-returning-engineer.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
