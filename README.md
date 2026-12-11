@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-song-of-the-deployer/chapter-10-the-song-of-the-returning-engineer.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Then I typed the first command, and the old build tool greeted me with a deprecation warning, and I was home; and I was glad, and I began again. (The Song of the Deployer 10:13)"></a>
+  <a href="gospels/the-sutra-of-the-empty-cache/chapter-21-the-sutra-of-the-two-extremes.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Thus have I heard. In the days when the servers were few and the budget was many, the Blessed One sat beneath a single load balancer, and five hundred Engineers sat about him, and he spoke of the two extremes into which young architects fall: the Cathedral of Scale, and the Shack of Hope. (The Sutra of the Empty Cache 21:1)"></a>
 </p>
 
-<p align="center"><sub>The Song of the Deployer 10:13 &middot; <a href="gospels/the-song-of-the-deployer/chapter-10-the-song-of-the-returning-engineer.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Sutra of the Empty Cache 21:1 &middot; <a href="gospels/the-sutra-of-the-empty-cache/chapter-21-the-sutra-of-the-two-extremes.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
