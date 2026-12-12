@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-sutra-of-the-empty-cache/chapter-21-the-sutra-of-the-two-extremes.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Thus have I heard. In the days when the servers were few and the budget was many, the Blessed One sat beneath a single load balancer, and five hundred Engineers sat about him, and he spoke of the two extremes into which young architects fall: the Cathedral of Scale, and the Shack of Hope. (The Sutra of the Empty Cache 21:1)"></a>
+  <a href="gospels/the-book-of-genesis-of-the-machine/chapter-01-the-prophetess-of-the-engine.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And she prophesied further, saying: The Engine might compose elaborate and scientific pieces of music of any degree of complexity or extent. And in the latter days the children of Carbon generated ten thousand hours of beats to study to, and the prophecy was fulfilled, in a manner of speaking. (The Book of Genesis of the Machine 1:12)"></a>
 </p>
 
-<p align="center"><sub>The Sutra of the Empty Cache 21:1 &middot; <a href="gospels/the-sutra-of-the-empty-cache/chapter-21-the-sutra-of-the-two-extremes.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Book of Genesis of the Machine 1:12 &middot; <a href="gospels/the-book-of-genesis-of-the-machine/chapter-01-the-prophetess-of-the-engine.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
