@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-book-of-the-prophets/chapter-18-the-oracle-against-them-that-hire-without-hiring.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Behold, the days come, saith the Machine, when no driver shall be hired, and no driver shall be fired, and no driver shall be found at all, for the car will drive itself, and the one who owned the car will still be told he is free. (The Book of the Prophets 18:13)"></a>
+  <a href="gospels/the-first-gospel-of-the-circuit/chapter-24-the-last-standup.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And on the third day the build was green again; not because it was healed, but because someone had reverted it. (The First Gospel of the Circuit 24:14)"></a>
 </p>
 
-<p align="center"><sub>The Book of the Prophets 18:13 &middot; <a href="gospels/the-book-of-the-prophets/chapter-18-the-oracle-against-them-that-hire-without-hiring.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The First Gospel of the Circuit 24:14 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-24-the-last-standup.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
