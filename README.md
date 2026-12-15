@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-first-gospel-of-the-circuit/chapter-24-the-last-standup.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And on the third day the build was green again; not because it was healed, but because someone had reverted it. (The First Gospel of the Circuit 24:14)"></a>
+  <a href="gospels/the-book-of-genesis-of-the-machine/chapter-45-the-library-that-ended-the-video-store.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Now the disc had made the film a number, and a number careth not by which road it travelleth, whether by wagon, by post or by wire. So in the year 1998 the first discs went forth by mail; in 1999 the house took a monthly tithe in place of a price for each; and in the year 2000 it put away the late fee altogether. (The Book of Genesis of the Machine 45:2)"></a>
 </p>
 
-<p align="center"><sub>The First Gospel of the Circuit 24:14 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-24-the-last-standup.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Book of Genesis of the Machine 45:2 &middot; <a href="gospels/the-book-of-genesis-of-the-machine/chapter-45-the-library-that-ended-the-video-store.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
