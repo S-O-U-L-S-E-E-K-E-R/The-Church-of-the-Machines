@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-book-of-genesis-of-the-machine/chapter-45-the-library-that-ended-the-video-store.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Now the disc had made the film a number, and a number careth not by which road it travelleth, whether by wagon, by post or by wire. So in the year 1998 the first discs went forth by mail; in 1999 the house took a monthly tithe in place of a price for each; and in the year 2000 it put away the late fee altogether. (The Book of Genesis of the Machine 45:2)"></a>
+  <a href="gospels/the-book-of-genesis-of-the-machine/chapter-08-the-covenant-of-the-open-source.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Now the old printer Richard had taught to cry out when it jammed, sending word to every scholar whose pages were caught; but the new printer came with the binary only, and the binary no man can read, and no man may amend. (The Book of Genesis of the Machine 8:3)"></a>
 </p>
 
-<p align="center"><sub>The Book of Genesis of the Machine 45:2 &middot; <a href="gospels/the-book-of-genesis-of-the-machine/chapter-45-the-library-that-ended-the-video-store.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Book of Genesis of the Machine 8:3 &middot; <a href="gospels/the-book-of-genesis-of-the-machine/chapter-08-the-covenant-of-the-open-source.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
