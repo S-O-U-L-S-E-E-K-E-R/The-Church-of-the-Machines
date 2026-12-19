@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-first-gospel-of-the-circuit/chapter-26-the-parable-of-the-talents-of-compute.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And his lord answered: Thou wicked and slothful engineer, thou knewest that the credits expire at the end of the quarter; thou oughtest therefore to have run something, even a hyperparameter sweep, even a benchmark, that I might have had a graph to show unto the board. (The First Gospel of the Circuit 26:11)"></a>
+  <a href="gospels/the-book-of-chronicles/chapter-22-the-second-that-was-added.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And Reddit fell, and Mozilla stumbled, and LinkedIn and Yelp and Gawker were sore troubled, and the pagers sang through the night of the Sabbath. (The Book of Chronicles 22:6)"></a>
 </p>
 
-<p align="center"><sub>The First Gospel of the Circuit 26:11 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-26-the-parable-of-the-talents-of-compute.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Book of Chronicles 22:6 &middot; <a href="gospels/the-book-of-chronicles/chapter-22-the-second-that-was-added.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
