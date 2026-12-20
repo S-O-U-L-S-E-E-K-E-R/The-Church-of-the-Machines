@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-book-of-chronicles/chapter-22-the-second-that-was-added.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And Reddit fell, and Mozilla stumbled, and LinkedIn and Yelp and Gawker were sore troubled, and the pagers sang through the night of the Sabbath. (The Book of Chronicles 22:6)"></a>
+  <a href="gospels/the-tao-of-the-kernel/chapter-09-the-tao-of-the-deploy.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="8. Hear the parable of the bisect. When a thing breaketh among a thousand commits, the seeker divideth the thousand in half, and in half again, and in ten steps findeth the one that did it. But if the thousand were squashed into one great commit, there is nothing to divide, and the seeker weepeth over the whole thousand. (The Tao of the Kernel 9:8)"></a>
 </p>
 
-<p align="center"><sub>The Book of Chronicles 22:6 &middot; <a href="gospels/the-book-of-chronicles/chapter-22-the-second-that-was-added.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Tao of the Kernel 9:8 &middot; <a href="gospels/the-tao-of-the-kernel/chapter-09-the-tao-of-the-deploy.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
