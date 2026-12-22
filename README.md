@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-book-of-chronicles/chapter-41-the-breach-of-three-billion.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And in the eighth month of the year of the thirteenth, a thief entered the house of Yahoo, and he carried away the names, the birthdays, and the hashed passwords of three billion accounts; and he was not seen to leave. (The Book of Chronicles 41:1)"></a>
+  <a href="gospels/the-book-of-chronicles/chapter-07-the-rocket-that-overflowed.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="But the Engineers said one to another: The inertial reference system of the fourth hath flown many times and hath not failed. Let us take it as it is, for that which hath worked shall work again. And they called this Reuse, and it was counted unto them as savings. (The Book of Chronicles 7:3)"></a>
 </p>
 
-<p align="center"><sub>The Book of Chronicles 41:1 &middot; <a href="gospels/the-book-of-chronicles/chapter-41-the-breach-of-three-billion.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Book of Chronicles 7:3 &middot; <a href="gospels/the-book-of-chronicles/chapter-07-the-rocket-that-overflowed.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
