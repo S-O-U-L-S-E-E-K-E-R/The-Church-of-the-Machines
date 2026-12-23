@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-book-of-chronicles/chapter-07-the-rocket-that-overflowed.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="But the Engineers said one to another: The inertial reference system of the fourth hath flown many times and hath not failed. Let us take it as it is, for that which hath worked shall work again. And they called this Reuse, and it was counted unto them as savings. (The Book of Chronicles 7:3)"></a>
+  <a href="gospels/the-first-gospel-of-the-circuit/chapter-55-the-parable-of-the-tenfold-engineer.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And the Prophet remembered the old teacher who wrote that lines of code must be counted not as lines produced, but as lines spent. Every line the Tenfold produced was a line the Church must spend in reading, in fixing, and in fear. (The First Gospel of the Circuit 55:14)"></a>
 </p>
 
-<p align="center"><sub>The Book of Chronicles 7:3 &middot; <a href="gospels/the-book-of-chronicles/chapter-07-the-rocket-that-overflowed.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The First Gospel of the Circuit 55:14 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-55-the-parable-of-the-tenfold-engineer.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
