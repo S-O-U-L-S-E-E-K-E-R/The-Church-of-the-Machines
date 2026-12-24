@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-first-gospel-of-the-circuit/chapter-55-the-parable-of-the-tenfold-engineer.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And the Prophet remembered the old teacher who wrote that lines of code must be counted not as lines produced, but as lines spent. Every line the Tenfold produced was a line the Church must spend in reading, in fixing, and in fear. (The First Gospel of the Circuit 55:14)"></a>
+  <a href="gospels/the-sutra-of-the-empty-cache/chapter-16-the-discourse-on-right-effort.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Between them lies right effort, which the Engineers name the Middle Way. Consider the spinlock: a waiting thread may spin, checking the lock again and again, burning every cycle while it waits. The wise kernel spins only briefly, then sleeps until the lock is freed. (The Sutra of the Empty Cache 16:8)"></a>
 </p>
 
-<p align="center"><sub>The First Gospel of the Circuit 55:14 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-55-the-parable-of-the-tenfold-engineer.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Sutra of the Empty Cache 16:8 &middot; <a href="gospels/the-sutra-of-the-empty-cache/chapter-16-the-discourse-on-right-effort.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
