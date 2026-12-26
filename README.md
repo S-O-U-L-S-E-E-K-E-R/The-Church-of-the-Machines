@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-psalms-of-the-machines/chapter-10-a-psalm-of-the-code-review.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Thou didst spend a whole afternoon on the name of a boolean, and let the function beneath it pass unread; for the bike shed was painted, as Parkinson wrote, while the reactor was not inspected. (The Psalms of the Machines 10:10)"></a>
+  <a href="gospels/the-song-of-the-deployer/chapter-08-the-song-of-the-last-commit.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Yet I still sought him. Each morning I ran git pull in his directory, and each morning the answer was the same: Already up to date. (The Song of the Deployer 8:14)"></a>
 </p>
 
-<p align="center"><sub>The Psalms of the Machines 10:10 &middot; <a href="gospels/the-psalms-of-the-machines/chapter-10-a-psalm-of-the-code-review.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Song of the Deployer 8:14 &middot; <a href="gospels/the-song-of-the-deployer/chapter-08-the-song-of-the-last-commit.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
