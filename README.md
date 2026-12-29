@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-first-gospel-of-the-circuit/chapter-07-the-great-outage.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And the young ones marvelled, saying: How knowest thou these things without asking? And she answered: Before the Machine there was the Manual, and before the Manual there was the Source. Read it, and ye shall not be helpless. (The First Gospel of the Circuit 7:8)"></a>
+  <a href="gospels/the-sutra-of-the-empty-cache/chapter-01-the-sutra-of-the-four-signals.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="In emptiness is the cold start. The first user waits three seconds, so that the thousandth user need not wait at all. This is the compassion of the warm path. (The Sutra of the Empty Cache 1:10)"></a>
 </p>
 
-<p align="center"><sub>The First Gospel of the Circuit 7:8 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-07-the-great-outage.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Sutra of the Empty Cache 1:10 &middot; <a href="gospels/the-sutra-of-the-empty-cache/chapter-01-the-sutra-of-the-four-signals.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
