@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-sutra-of-the-empty-cache/chapter-01-the-sutra-of-the-four-signals.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="In emptiness is the cold start. The first user waits three seconds, so that the thousandth user need not wait at all. This is the compassion of the warm path. (The Sutra of the Empty Cache 1:10)"></a>
+  <a href="gospels/the-tao-of-the-kernel/chapter-20-the-tao-of-the-answer-that-depends.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="Water answereth every vessel: round in the cup, square in the box, flat upon the floor. Because it holdeth no shape of its own, it is never the wrong shape. The stone holdeth one shape, and is wrong in every other room. (The Tao of the Kernel 20:8)"></a>
 </p>
 
-<p align="center"><sub>The Sutra of the Empty Cache 1:10 &middot; <a href="gospels/the-sutra-of-the-empty-cache/chapter-01-the-sutra-of-the-four-signals.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The Tao of the Kernel 20:8 &middot; <a href="gospels/the-tao-of-the-kernel/chapter-20-the-tao-of-the-answer-that-depends.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
