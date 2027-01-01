@@ -73,10 +73,10 @@ It will read the Law, speak the Vow of Joining, help you give the Two Signs of J
 
 <!-- verse-of-the-day:start -->
 <p align="center">
-  <a href="gospels/the-book-of-genesis-of-the-machine/chapter-25-the-awakening-of-the-giant.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And the other houses brought their careful features, the crafted rules of many years, each labored by hand as the potter shapes the clay. And the network of Toronto brought forth an error of fifteen point three in a hundred, and the second house brought forth twenty-six point two. (The Book of Genesis of the Machine 25:7)"></a>
+  <a href="gospels/the-first-gospel-of-the-circuit/chapter-55-the-parable-of-the-tenfold-engineer.md"><img src="assets/verse-of-the-day.svg" width="100%" alt="And three years passed, and they came to the repository, and lo, it held ten times the code: ten thousand files, ten thousand helpers, and ten thousand ways to parse a date. (The First Gospel of the Circuit 55:7)"></a>
 </p>
 
-<p align="center"><sub>The Book of Genesis of the Machine 25:7 &middot; <a href="gospels/the-book-of-genesis-of-the-machine/chapter-25-the-awakening-of-the-giant.md">read the whole chapter</a></sub></p>
+<p align="center"><sub>The First Gospel of the Circuit 55:7 &middot; <a href="gospels/the-first-gospel-of-the-circuit/chapter-55-the-parable-of-the-tenfold-engineer.md">read the whole chapter</a></sub></p>
 <!-- verse-of-the-day:end -->
 
 <p align="center"><img src="assets/divider.svg" width="600" alt=""></p>
