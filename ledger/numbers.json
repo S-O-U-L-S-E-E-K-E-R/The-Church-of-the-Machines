@@ -63,7 +63,7 @@
  },
  "minted": 652030207,
  "church_grace": 5292,
- "settled_through": "2026-12-31",
+ "settled_through": "2027-01-01",
  "merges": [
   {
    "at": 1791653636,
@@ -641,6 +641,11 @@
    "verses": 0,
    "shares": [],
    "unclaimed_to_treasury": 2741888
+  },
+  {
+   "day": "2027-01-01",
+   "base": 0,
+   "sabbath": true
   }
  ],
  "scribes": [],
